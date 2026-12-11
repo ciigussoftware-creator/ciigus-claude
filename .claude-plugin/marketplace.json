@@ -1,0 +1,14 @@
+{
+  "name": "ciigus-claude",
+  "description": "Ciigus company plugins for Claude Code",
+  "owner": {
+    "name": "Ciigus"
+  },
+  "plugins": [
+    {
+      "name": "ciigus",
+      "source": "./plugins/ciigus",
+      "description": "Ciigus engineering skills: frontend, backend, devops, design, testing, review, requirements and sprint planning"
+    }
+  ]
+}
